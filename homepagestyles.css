@@ -1,0 +1,400 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    color: white;
+    font-family: arial, helvetica sans-serif;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: rgb(2, 2, 36);
+}
+
+.navbar-container {
+    position: fixed;
+    top: 0;
+    box-shadow: 0 0 5px 0 white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    background-color: rgb(29, 91, 224);
+    width: 100%;
+    z-index: 100;
+    margin: 0;
+
+}
+
+.company-name {
+    font-family: 'Momo Trust Display', Arial, Helvetica, sans-serif;
+    font-size: 2rem;
+    font-weight: 100px;
+    margin-left: 5px;
+    padding: 10px;
+    text-shadow: 0 0 15px rgb(2, 2, 36);
+    transition: 0.3s ease;
+}
+
+.company-name:hover {
+    text-shadow: 0 0 60px rgb(9, 9, 24);
+}
+
+.items {
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+#home {
+    border-bottom: 4px solid rgb(2, 2, 36);
+    box-shadow: 0px 0px 90px 0px rgb(2, 2, 36);
+
+}
+
+#register {
+    background-color: rgb(2, 2, 36);
+    border: 2px solid white;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    margin-right: 30px;
+    box-shadow: 0px 0px 5px 2px rgb(2, 2, 36);
+
+}
+
+.items:hover {
+    background-color: rgba(253, 253, 253, 1);
+    color: rgb(2, 2, 36);
+    border: 2px solid rgb(3, 2, 36);
+    box-shadow: 0px 0px 5px 2px rgb(2, 2, 36);
+}
+
+#register:hover {
+    background-color: rgba(253, 253, 253, 1);
+    color: rgb(2, 2, 36);
+    border: 2px solid rgb(3, 2, 36);
+}
+
+.mobile-navbar {
+    display: none;
+}
+
+.mobile-navbar-items {
+    list-style-type: none;
+    position: absolute;
+    font-size: 13px;
+    margin: 10px 20px;
+    padding: 10px 20px;
+}
+
+.mobile-items {
+    transition: 0.2s ease;
+    margin-bottom: 15px;
+}
+
+.mobile-items:hover {
+    text-shadow: 0 0 15px white;
+    text-decoration: underline;
+    color: rgb(2, 2, 36);
+}
+
+#mobile-home {
+    border-bottom: 2px solid white;
+}
+
+#mobile-home:hover {
+    border-bottom: 2px solid rgb(2, 2, 36);
+}
+
+.navbar-list {
+    margin-bottom: 10px;
+}
+
+.first-section {
+    font-size: 3rem;
+    margin: 20px;
+    text-align: center;
+    padding-top: 150px;
+
+}
+
+.explore-btn {
+    padding: 10px 20px;
+    margin: 10px auto;
+    border-radius: 25px;
+    border: 4px solid white;
+    background-color: rgb(29, 91, 224);
+    font-weight: bold;
+    font-size: large;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.explore-btn:hover {
+    background-color: rgb(2, 2, 36);
+    border: 4px solid rgb(255, 255, 255);
+    box-shadow: 0px 0px 15px 2px rgb(249, 249, 252);
+}
+
+.text-one {
+    font-size: 1.8rem;
+}
+
+.second-section-container {
+    padding: 0;
+    margin: 0;
+    height: 450px;
+    overflow: hidden;
+}
+
+.second-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    overflow-x: visible;
+    overflow-y: hidden;
+    margin: auto;
+    max-width: 1200;
+    width: 90%;
+    height: 500px;
+}
+
+figure {
+    margin: 10px;
+}
+
+img {
+    border-radius: 25px;
+    width: 400px;
+    box-shadow: 0 0 5px 0 rgb(2, 2, 36);
+}
+
+.h2a {
+    text-align: center;
+    margin: 30px;
+    margin-bottom: 0px;
+    font-size: 1.8rem;
+}
+
+.third-section {
+    background-color: rgb(0, 0, 26);
+    margin: 20px 0 0 0;
+    padding: 20px;
+}
+
+.third-section-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.advantage {
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: rgb(0, 0, 36);
+    height: 350px;
+    max-width: 250px;
+    box-shadow: 5px 5px 10px 0px rgb(21, 21, 141);
+    margin: 30px 20px;
+    border-radius: 30px;
+    border: 1px solid rgb(255, 255, 255);
+    text-align: center;
+    justify-content: center;
+    overflow: auto;
+    cursor: pointer;
+
+}
+
+.advantage:hover {
+    box-shadow: 5px 5px 10px 5px rgb(21, 21, 141);
+    border: 4px solid white;
+}
+
+h3 {
+    text-align: center;
+    padding-top: 20px;
+    margin-bottom: 10px;
+}
+
+.adv {
+    text-align: left;
+    line-height: 25px;
+}
+
+.fourth-section {
+    background-color: rgb(162, 184, 204);
+    padding: 20px;
+    text-align: center;
+}
+
+.h2b {
+    font-size: 2.4rem;
+    color: black;
+    margin-top: 10px;
+}
+
+.fourth-section-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: black;
+    margin: 10px;
+    padding: 10px;
+}
+
+.h2b-subtext {
+    color: black;
+    margin-bottom: 10px;
+    font-weight: bold;
+
+}
+
+.fleet-img {
+    max-width: 100%;
+}
+
+.fleet {
+    background-color: rgb(4, 4, 63);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 15px 0px rgb(0, 0, 0);
+}
+
+.detail-btn {
+    padding: 10px 20px;
+    margin: 10px auto;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: large;
+    cursor: pointer;
+    background-color: rgb(2, 2, 36);
+    transition: all 0.3s ease-in-out;
+    width: 70%;
+    box-shadow: 0 0 5px 0 white;
+}
+
+.detail-btn:hover {
+    box-shadow: 0px 0px 10px 2px rgb(249, 249, 252);
+    background-color: rgb(16, 16, 94);
+    color: white;
+}
+
+.fifth-section {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.h1e {
+    padding: 10px;
+    font-size: 1.8rem;
+}
+
+.fifth-section-text {
+    margin-bottom: 40px;
+}
+
+.register-btn {
+    padding: 10px 20px;
+    margin: 10px auto;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: large;
+    cursor: pointer;
+    background-color: rgb(2, 2, 36);
+    border: 4px solid rgb(255, 255, 255);
+    box-shadow: 0px 0px 15px 2px rgb(249, 249, 252);
+    transition: all 0.3s ease-in-out;
+}
+
+.register-btn:hover {
+    box-shadow: 0px 0px 30px 2px rgb(249, 249, 252);
+    background-color: rgb(16, 16, 94);
+}
+
+footer {
+    text-align: center;
+    margin: 20px 0 0 0;
+    padding: 30px;
+    background-color: rgb(29, 91, 224);
+}
+
+.h3footer {
+    font-family: 'Momo Trust Display', Arial, Helvetica, sans-serif;
+    font-size: 2rem;
+    font-weight: 100px;
+    margin-left: 5px;
+    padding: 10px;
+    text-shadow: 0 0 15px rgb(2, 2, 36);
+    transition: 0.3s ease;
+    color: rgb(165, 173, 173);
+}
+
+.h3footer:hover {
+    text-shadow: 0 0 60px rgb(9, 9, 24);
+    color: white;
+}
+
+.footer-nav {
+    max-width: 1400px;
+    justify-content: space-between;
+    margin: auto;
+
+}
+
+.footer-nav-item {
+    font-weight: bold;
+    color: rgb(180, 187, 187);
+    padding: 5px;
+    transition: all 0.3s ease;
+}
+
+.footer-nav-item:hover {
+    color: white;
+    border-bottom: 2px solid white;
+}
+
+.copyright {
+    margin-top: 40px;
+}
+
+@media (max-width:1200px) {
+    .navbar-items {
+        display: none;
+    }
+
+    .mobile-navbar-items {
+        display: contents;
+    }
+
+    .third-section-container {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .advantage {
+        max-width: 100%;
+        height: auto;
+        border: 4px solid white;
+        border-radius: 0;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+        margin-bottom: 5px;
+    }
+
+    .advantage:hover {
+        border: 6px solid white;
+    }
+
+    .mobile-navbar {
+        display: block;
+    }
+}
